@@ -1,0 +1,112 @@
+1
+00:00:00,000 --> 00:00:05,200
+Tutorial UAS Pemrograman Web 2   •   Muhamad ROpik   /   231011403029   /   07TPLE016
+
+2
+00:00:05,200 --> 00:00:09,730
+Buka index.html di peramban. Saldo, promo, dan semua transaksi di sini hanya simulasi.
+
+3
+00:00:09,730 --> 00:00:13,870
+Pilih Listrik PLN di Beranda. Layanan lain tersedia di menu Bayar Tagihan.
+
+4
+00:00:13,870 --> 00:00:18,790
+Masukkan nomor pelanggan atau pilih salah satu contoh. Klik Cek Tagihan.
+
+5
+00:00:18,790 --> 00:00:23,760
+Periksa nama, periode, denda, dan total tagihan. Klik Lanjutkan Pembayaran.
+
+6
+00:00:23,760 --> 00:00:29,300
+Pilih Virtual Account dan bank tujuan. Nomor VA akan dibuat secara otomatis.
+
+7
+00:00:29,300 --> 00:00:34,940
+Jangan kirim uang sungguhan. Klik Bayar Sekarang untuk menyelesaikan simulasi.
+
+8
+00:00:34,940 --> 00:00:40,560
+Gunakan Cetak Struk untuk mencetak atau menyimpan bukti sebagai PDF.
+
+9
+00:00:40,560 --> 00:00:45,370
+Untuk membayar SPP, buka Biaya Kuliah dan masukkan 12 digit NIM.
+
+10
+00:00:45,370 --> 00:00:50,740
+Klik Lihat Tagihan Semester. Cicilan yang lunas tidak bisa dipilih kembali.
+
+11
+00:00:50,740 --> 00:00:56,340
+Centang cicilan ketiga dan keempat. Total pembayaran berubah menjadi Rp900.000.
+
+12
+00:00:56,340 --> 00:01:01,780
+Klik Bayar Cicilan, periksa kembali rincian, lalu pilih QRIS.
+
+13
+00:01:01,780 --> 00:01:09,310
+QR simulasi berlaku lima menit. Klik Bayar Sekarang sebelum waktu habis.
+
+14
+00:01:09,310 --> 00:01:15,300
+Satu struk memuat kedua cicilan. Setelah selesai, status keduanya menjadi Lunas.
+
+15
+00:01:15,300 --> 00:01:19,600
+Untuk mencari tagihan ujian, buka Kode Tagihan dan pilih contoh kode UTS.
+
+16
+00:01:19,600 --> 00:01:24,660
+Klik Cek Tagihan. Periksa nomor, nama mahasiswa, dan keterangan semester.
+
+17
+00:01:24,660 --> 00:01:28,420
+Lanjutkan pembayaran, lalu pilih Teller / Kasir.
+
+18
+00:01:28,420 --> 00:01:37,790
+Perhatikan kode dan lokasi kasir simulasi. Klik Bayar Sekarang untuk konfirmasi.
+
+19
+00:01:37,790 --> 00:01:42,620
+Buka Pulsa & Data. Awali nomor HP dengan 08 dan masukkan 10 sampai 13 digit.
+
+20
+00:01:42,620 --> 00:01:48,070
+Provider terdeteksi otomatis. Pilih nominal pulsa atau pindah ke Paket Data.
+
+21
+00:01:48,070 --> 00:01:51,870
+Masukkan nomor tujuan, pilih paket 15 GB, dan periksa harganya.
+
+22
+00:01:51,870 --> 00:01:57,200
+Klik Lanjutkan Pembayaran. Periksa nomor tujuan dan gunakan Saldo BayarKita.
+
+23
+00:01:57,200 --> 00:02:03,640
+Saldo akan berkurang sesuai total pembayaran dan bertambah jika ada cashback.
+
+24
+00:02:03,640 --> 00:02:08,740
+Buka Riwayat untuk melihat transaksi yang tersimpan di peramban ini.
+
+25
+00:02:08,740 --> 00:02:13,270
+Gunakan filter layanan atau cari berdasarkan ID transaksi dan nomor tujuan.
+
+26
+00:02:13,270 --> 00:02:20,020
+Klik transaksi untuk membuka kembali struk. Hapus Riwayat akan menghapus semua struk.
+
+27
+00:02:20,020 --> 00:02:27,140
+Klik inisial profil untuk melihat identitas mahasiswa dan membuka Pusat Bantuan.
+
+28
+00:02:27,140 --> 00:02:31,740
+Terima kasih   •   Muhamad ROpik   /   231011403029   /   07TPLE016
+

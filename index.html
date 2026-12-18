@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#008777" />
+    <title>BayarKita — Beranda</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/qrcode.js"></script>
+    <script defer src="js/icons.js"></script>
+    <script defer src="js/utils.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/views.js"></script>
+    <script defer src="js/payment.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#utama">Langsung ke konten</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#beranda"
+          ><img src="assets/logo.svg" width="40" height="40" alt="" />Bayar<span>Kita</span></a
+        >
+        <nav aria-label="Navigasi utama"></nav>
+        <div class="tools"></div>
+      </div>
+    </header>
+    <main class="wrap" id="utama" tabindex="-1">
+      <noscript>Aktifkan JavaScript untuk menggunakan BayarKita.</noscript>
+    </main>
+    <footer class="wrap">
+      <span>© BayarKita · Simulasi pembayaran</span
+      ><span>Muhamad Ropik · 231011403029 · 07TPLE016</span
+      ><button data-action="help">Pusat Bantuan</button>
+    </footer>
+    <dialog aria-labelledby="title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
